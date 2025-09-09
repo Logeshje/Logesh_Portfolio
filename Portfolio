@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Logesh | QA & Test Automation Portfolio</title>
+  <meta name="description" content="Logesh — LMS Test Analyst & SDET. Selenium + TestNG, Playwright, Appium, REST Assured. CI with GitHub Actions. Allure & Extent Reports." />
+  <meta property="og:title" content="Logesh | QA & Test Automation Portfolio" />
+  <meta property="og:description" content="SDET portfolio: Selenium/TestNG, Playwright, Appium, REST Assured, GitHub Actions, Allure & Extent Reports." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230f172a'/><text x='50' y='58' font-size='56' fill='%23ffffff' text-anchor='middle' font-family='Arial, Helvetica, sans-serif'>L</text></svg>">
+  <style>
+    :root{
+      --bg: #0b1220; /* slate-950 */
+      --panel: #0f172a; /* slate-900 */
+      --muted: #94a3b8; /* slate-400 */
+      --text: #e2e8f0; /* slate-200 */
+      --accent: #22c55e; /* green-500 */
+      --card: #111827; /* gray-900 */
+      --ring: rgba(34,197,94,0.45);
+    }
+    @media (prefers-color-scheme: light){
+      :root{ --bg:#ffffff; --panel:#f8fafc; --muted:#475569; --text:#0f172a; --card:#ffffff; }
+    }
+    *{ box-sizing:border-box }
+    html, body{ height:100% }
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 80% -10%, rgba(34,197,94,.12), transparent 60%), var(--bg);
+      color: var(--text);
+      line-height:1.6;
+    }
+    a{ color: var(--accent); text-decoration: none }
+    a:hover{ text-decoration: underline }
+    .container{ max-width:1100px; margin:auto; padding: 24px }
+    header{ position: sticky; top:0; z-index:10; backdrop-filter: blur(6px); background: color-mix(in srgb, var(--panel) 80%, transparent); border-bottom:1px solid color-mix(in srgb, var(--muted) 20%, transparent); }
+    nav{ display:flex; align-items:center; justify-content:space-between; gap:16px; padding: 12px 24px }
+    .brand{ display:flex; gap:12px; align-items:center; font-weight:700; letter-spacing:.3px }
+    .badge{ font-size:12px; padding:4px 8px; border:1px solid color-mix(in srgb, var(--muted) 35%, transparent); border-radius:999px; color:var(--muted) }
+    .navlinks a{ margin-left:16px; color: var(--text) }
+    .cta{ display:inline-flex; align-items:center; gap:8px; padding:10px 14px; border-radius:12px; background: var(--accent); color:#04130a; font-weight:700; border: 1px solid color-mix(in srgb, var(--accent) 55%, #000); box-shadow: 0 1px 0 0 #000 inset, 0 10px 20px -10px var(--ring); }
+    .cta.secondary{ background: transparent; color: var(--text); border-color: color-mix(in srgb, var(--muted) 35%, transparent) }
+    .hero{ display:grid; grid-template-columns: 1.2fr .8fr; gap:32px; padding: 56px 24px }
+    .hero h1{ font-size: clamp(28px, 4vw, 46px); line-height:1.2; margin: 0 0 12px }
+    .hero p{ color: var(--muted); margin: 0 0 20px }
+    .pillrow{ display:flex; flex-wrap:wrap; gap:8px; margin: 16px 0 28px }
+    .pill{ padding:6px 10px; border-radius:999px; border:1px solid color-mix(in srgb, var(--muted) 25%, transparent); color: var(--muted); font-size:13px }
+    .panel{ background: linear-gradient(180deg, color-mix(in srgb, var(--panel) 95%, transparent), color-mix(in srgb, var(--panel) 95%, transparent)); border:1px solid color-mix(in srgb, var(--muted) 18%, transparent); border-radius:18px; padding: 18px }
+    .grid{ display:grid; gap:16px }
+    .grid.cols-3{ grid-template-columns: repeat(3, 1fr) }
+    .grid.cols-2{ grid-template-columns: repeat(2, 1fr) }
+    @media (max-width: 900px){ .hero{ grid-template-columns:1fr } .grid.cols-3{ grid-template-columns:1fr } .grid.cols-2{ grid-template-columns:1fr } }
+    section{ padding: 14px 24px 32px }
+    h2{ font-size: clamp(22px, 3vw, 28px); margin: 6px 0 14px }
+    .card{ background: var(--card); border:1px solid color-mix(in srgb, var(--muted) 18%, transparent); border-radius:16px; padding:16px; height:100%; display:flex; flex-direction:column; gap:10px }
+    .card h3{ margin:0; font-size:18px }
+    .meta{ font-size:12px; color: var(--muted) }
+    .list{ margin:0; padding-left:18px }
+    .list li{ margin:6px 0 }
+    footer{ padding: 28px 24px 60px; color: var(--muted) }
+    .kpi{ display:flex; gap:18px; flex-wrap:wrap }
+    .kpi .item{ background: var(--card); border:1px solid color-mix(in srgb, var(--muted) 18%, transparent); border-radius:14px; padding:10px 12px; font-size:13px }
+    .sr-only{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0 }
+    .note{ font-size:13px; color: var(--muted) }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <div class="brand">
+        <span aria-hidden="true">🧪</span> <span>Logesh • SDET / QA</span>
+        <span class="badge">Open to opportunities</span>
+      </div>
+      <div class="navlinks" role="navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#reports">Reports</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Hi, I'm Logesh — LMS Test Analyst & SDET</h1>
+        <p>Specialized in Selenium + TestNG, Playwright (TS), Appium, and REST Assured. I automate web & mobile testing, wire CI on GitHub Actions, and publish Allure & Extent reports at scale.</p>
+        <div class="pillrow">
+          <span class="pill">Selenium • TestNG</span>
+          <span class="pill">Playwright • TypeScript</span>
+          <span class="pill">Appium</span>
+          <span class="pill">REST Assured</span>
+          <span class="pill">GitHub Actions</span>
+          <span class="pill">Allure • ExtentReports</span>
+          <span class="pill">Maven • Java</span>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap">
+          <a class="cta" href="resume.pdf" download>⬇️ Download Résumé</a>
+          <a class="cta secondary" href="#projects">View Projects ↓</a>
+        </div>
+        <div class="kpi" style="margin-top:18px">
+          <div class="item">✅ 100% free hosting via GitHub Pages</div>
+          <div class="item">🔄 CI-driven nightly runs</div>
+          <div class="item">📸 Auto screenshots on pass/fail</div>
+        </div>
+      </div>
+      <aside class="panel">
+        <strong>Quick Links</strong>
+        <ul class="list">
+          <li><a href="#reports">Sample Allure / Extent dashboards</a></li>
+          <li><a href="#projects">Quiz automation suite (Azvasa LMS)</a></li>
+          <li><a href="#contact">Contact & availability</a></li>
+          <li><a href="mailto:logesh@azvasa.in?subject=Interview%20Opportunity%20for%20SDET">Email me</a></li>
+          <li><a href="#" aria-label="LinkedIn (replace # with your profile)">LinkedIn</a> · <a href="#" aria-label="GitHub (replace #)">GitHub</a></li>
+        </ul>
+        <p class="note">Tip: Replace <code>#</code> links with your actual profiles before publishing.</p>
+      </aside>
+    </section>
+
+    <section id="projects">
+      <h2>Flagship Projects</h2>
+      <div class="grid cols-3">
+        <article class="card">
+          <h3>Azvasa LMS — Quiz Automation</h3>
+          <div class="meta">Selenium • TestNG • Java • Maven • Allure/Extent • GitHub Actions</div>
+          <ul class="list">
+            <li>End‑to‑end automation for Practice, Unit & Formal assessments with dynamic option handling.</li>
+            <li>Data‑driven via Excel (Apache POI) with student‑wise reporting & screenshots.</li>
+            <li>Headless CI on Ubuntu, cron‑scheduled, email notifications on completion.</li>
+          </ul>
+          <div style="margin-top:auto; display:flex; gap:10px; flex-wrap:wrap">
+            <a class="cta secondary" href="#">Repo</a>
+            <a class="cta secondary" href="#reports">Reports</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Web UI Tests — Playwright / TS</h3>
+          <div class="meta">Playwright • TypeScript • Parallel runs • Trace viewer</div>
+          <ul class="list">
+            <li>Cross‑browser matrix (Chromium, Firefox, WebKit) with retries & trace artifacts.</li>
+            <li>CI artifacts: HTML report, videos, and network logs uploaded per run.</li>
+          </ul>
+          <div style="margin-top:auto; display:flex; gap:10px; flex-wrap:wrap">
+            <a class="cta secondary" href="#">Repo</a>
+            <a class="cta secondary" href="#">HTML Report</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>API Smoke — REST Assured</h3>
+          <div class="meta">REST Assured • TestNG • JSON Schema</div>
+          <ul class="list">
+            <li>Login flow validation + schema/contracts with reusable request specs.</li>
+            <li>Asserts logged to console, TestNG emailable report, and custom HTML.</li>
+          </ul>
+          <div style="margin-top:auto; display:flex; gap:10px; flex-wrap:wrap">
+            <a class="cta secondary" href="#">Repo</a>
+            <a class="cta secondary" href="#">Emailable Report</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Core Skills & Tooling</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Automation</h3>
+          <p>Selenium, TestNG, Playwright (TS), Appium, REST Assured, Maven, JUnit, Postman</p>
+          <h3>CI/CD</h3>
+          <p>GitHub Actions, Jenkins, cron, artifacts, email notifications</p>
+          <h3>Reporting</h3>
+          <p>Allure, ExtentReports, custom HTML dashboards, screenshots & videos</p>
+          <h3>Data & Utilities</h3>
+          <p>Apache POI (Excel), JSON schema, log4j, Git</p>
+        </div>
+        <div class="card">
+          <h3>Highlights</h3>
+          <ul class="list">
+            <li>Stabilized flaky DOM interactions (mask overlays, dynamic IDs) with robust waits.</li>
+            <li>Reusable page objects for quiz flows; randomization with deterministic seeds.</li>
+            <li>Nightly headless runs; captured final submission screenshots for audit.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="reports">
+      <h2>Sample Reports</h2>
+      <div class="grid cols-3">
+        <div class="card">
+          <h3>Allure Dashboard</h3>
+          <p class="meta">Attach your hosted report or CI artifact link.</p>
+          <a class="cta secondary" href="#">View Allure</a>
+        </div>
+        <div class="card">
+          <h3>Extent Report</h3>
+          <p class="meta">Attach a static HTML report from a recent run.</p>
+          <a class="cta secondary" href="#">View Extent</a>
+        </div>
+        <div class="card">
+          <h3>Playwright HTML Report</h3>
+          <p class="meta">Link to hosted HTML report or zipped artifact.</p>
+          <a class="cta secondary" href="#">View Report</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="panel">
+        <p>Open to QA/SDET roles. Email <a href="mailto:logesh@azvasa.in">logesh@azvasa.in</a> or message on LinkedIn.</p>
+        <p class="note">If you prefer a form, embed a <a href="https://forms.gle/" target="_blank" rel="noopener">Google Form</a> and link it here (free).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <small>© <span id="year"></span> Logesh • Built with plain HTML/CSS • Hosted free on GitHub Pages</small>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
